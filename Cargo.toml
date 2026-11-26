@@ -1,0 +1,15 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+[workspace]
+resolver = "2"
+members = [
+    "programs/*"
+]
+exclude = [
+    "rust-sdk",
+    "ts-sdk",
+    "docs",
+    "examples"
+]
+
+[profile.release]
+overflow-checks = false
