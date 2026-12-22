@@ -4585,10 +4585,10 @@ __metadata:
     "@orca-so/tx-sender": "npm:^3.0.0"
     "@orca-so/whirlpools-client": "npm:*"
     "@orca-so/whirlpools-core": "npm:*"
-    "@solana-program/memo": "npm:^0.10.0"
-    "@solana-program/system": "npm:^0.10.0"
+    "@solana-program/memo": "npm:^0.16.0"
+    "@solana-program/system": "npm:^0.16.0"
     "@solana-program/token": "npm:^0.9.0"
-    "@solana-program/token-2022": "npm:^0.6.1"
+    "@solana-program/token-2022": "npm:^0.21.0"
     "@solana/kit": "npm:^5.0.0"
     "@solana/sysvars": "npm:^5.0.0"
     litesvm: "npm:^0.4.0"
@@ -4941,12 +4941,23 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@solana-program/memo@npm:^0.10.0":
-  version: 0.10.0
-  resolution: "@solana-program/memo@npm:0.10.0"
+"@solana-program/memo@npm:^0.16.0":
+  version: 0.16.0
+  resolution: "@solana-program/memo@npm:0.16.0"
   peerDependencies:
-    "@solana/kit": ^5.0
-  checksum: 10c0/4fb1f259d6bf3e2fe16893ea1ef9790b9c2d323f75f3a0d102a6a8ef16c7b47fe9ac0dd9203cc2711f6378d676c713844c6d24afd2874fbbfd744c71f66c0519
+    "@solana/kit": ^8.5.0
+  checksum: 10c0/c4a026a33b038715ac5f81ce7939071a7531e5bfbdfec8b3584dca36765a2edf9165470110a3138a3290cf0e776fedc8c99aa5136c4353725f97922da4b361bb
+  languageName: node
+  linkType: hard
+
+"@solana-program/record@npm:^0.6.0":
+  version: 0.6.0
+  resolution: "@solana-program/record@npm:0.6.0"
+  dependencies:
+    "@solana-program/system": "npm:^0.16.0"
+  peerDependencies:
+    "@solana/kit": ^8.5.0
+  checksum: 10c0/99fdb254257605787941787aae668e7f2e7aa0dae529f1dc860c6810c50fb27f6b4225bb03be2e53d22e3fa38fbbf7ad579b50ae1a9d086a3e60cc003070e009
   languageName: node
   linkType: hard
 
@@ -4968,13 +4979,30 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@solana-program/token-2022@npm:^0.6.1":
-  version: 0.6.1
-  resolution: "@solana-program/token-2022@npm:0.6.1"
+"@solana-program/system@npm:^0.16.0":
+  version: 0.16.0
+  resolution: "@solana-program/system@npm:0.16.0"
   peerDependencies:
-    "@solana/kit": ^5.0
-    "@solana/sysvars": ^5.0
-  checksum: 10c0/bc9af5b18df2e87c256c05dd4f575cb94767ad770753b4c6979aca81c864ba034eb9d591be9933f93e16d5b7dd6f28da4055348a6ffa93a4ab72d4bf6fe14092
+    "@solana/kit": ^8.5.0
+  checksum: 10c0/ee4b0425a51d63e8d1f156d71cb00e01c13798e3c2ed563f062ad093a1cc3672365051904eb27c4496df6afe23c6a8c80aea666293172cced56811217d20da81
+  languageName: node
+  linkType: hard
+
+"@solana-program/token-2022@npm:^0.21.0":
+  version: 0.21.0
+  resolution: "@solana-program/token-2022@npm:0.21.0"
+  dependencies:
+    "@solana-program/record": "npm:^0.6.0"
+    "@solana-program/system": "npm:^0.16.0"
+    "@solana-program/zk-elgamal-proof": "npm:^0.5.0"
+  peerDependencies:
+    "@solana/kit": ^8.5.0
+    "@solana/sysvars": ^8.0.0
+    "@solana/zk-sdk": ^0.5.4
+  peerDependenciesMeta:
+    "@solana/zk-sdk":
+      optional: true
+  checksum: 10c0/893eb84eb844547bdd1d9c0c61f4a14c23e7c02a1c8d16c13129e4df5397a7e77cbfdc144cb7f55d62a03d16952e344090b177dc20bf3ddbe69e9d4034fecaf8
   languageName: node
   linkType: hard
 
@@ -4995,6 +5023,17 @@ __metadata:
   peerDependencies:
     "@solana/kit": ^5.0
   checksum: 10c0/f23b591e0ad27aa05e940429de73ebc0b9cbb65542e5aae775ac616577307d341d3335e36e24a38ba7612bcc584e50bd7cec360ca4904f42219f2708a9d453aa
+  languageName: node
+  linkType: hard
+
+"@solana-program/zk-elgamal-proof@npm:^0.5.0":
+  version: 0.5.0
+  resolution: "@solana-program/zk-elgamal-proof@npm:0.5.0"
+  dependencies:
+    "@solana-program/system": "npm:^0.16.0"
+  peerDependencies:
+    "@solana/kit": ^8.5.0
+  checksum: 10c0/e49ed29e23a8a3109487d0dc2fc9d987f734ec4d803c042e2cd50e00a25bf44243b49e178508e402af3fe9aca68507b9f6f0976dd541313e65a92bdf5b14ef05
   languageName: node
   linkType: hard
 
